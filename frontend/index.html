@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">Hotel Assistant</span>
+      </div>
+      <span class="muted small">RAG &middot; Reservations</span>
+    </div>
+  </header>
+
+  <main class="container chat">
+    <div id="messages" class="messages" aria-live="polite"></div>
+
+    <form id="composer" class="composer" autocomplete="off">
+      <textarea
+        id="input"
+        rows="1"
+        placeholder="Ask about the hotel, or make a reservation&hellip;"
+        aria-label="Message"
+      ></textarea>
+      <button type="submit" id="send">Send</button>
+    </form>
+
+  </main>
+
+  <script src="/static/marked.min.js"></script>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

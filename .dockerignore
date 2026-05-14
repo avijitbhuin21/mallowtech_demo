@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+.env
+.env.local
+data/reservations.db
+.git
+.gitignore
+.idea
+.vscode
+*.md
+!README.md
+plan.md
+instructions.md
